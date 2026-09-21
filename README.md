@@ -2,7 +2,7 @@
   
   <h1>Arnav De</h1>
   
-  <b>@ Indian Institute of Technology Guwahati</b><br>
+  <b>B.Tech @ Indian Institute of Technology Guwahati</b><br>
   Majoring in <b>Mechanical Engineering</b><br>
   Minoring in <b>Electronics and Communication Engineering</b>
   
