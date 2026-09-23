@@ -17,6 +17,12 @@
 
 </div>
 
+---
+
+### ⌘ About Me
+
+---
+
 ### ⌘ Technical Arsenal
 
 <p align="left">
@@ -36,4 +42,19 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-<br>
+---
+
+### ⌘ Featured Projects
+
+---
+
+### ⌘ Github Stats
+
+---
+
+### ⌘ Competitive Arena
+
+---
+
+### ⌘ Off Track
+
