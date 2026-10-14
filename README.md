@@ -50,11 +50,19 @@
 
 ### ⌘ Github Stats
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Omniman2024&show_icons=true&theme=radical&hide_border=true&hide_rank=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omniman2024&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</p>
+
 ---
 
 ### ⌘ Competitive Arena
 
+I actively participate in algorithmic problem-solving and machine learning challenges to continuously sharpen my logic and optimization skills:
+
+*   <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="16" height="16" /> **[Codeforces (DarthRevan1729)](https://codeforces.com/profile/DarthRevan1729):** Competing in high-pressure, timed contests to hone computational logic and advanced algorithmic strategies, coding primarily in **C++**.
+*   <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="16" height="16" /> **[LeetCode (GrandmasterYoda)](https://leetcode.com/u/GrandmasterYoda/):** Strengthening core DSA intuition and tackling complex database queries using a versatile stack of **C++, Python, and MySQL**.
+*   <img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="16" height="16" /> **[Kaggle (Bloodraven)](https://www.kaggle.com/arnavde):** Engineering features and training predictive machine learning models for data science competitions, leveraging analytical frameworks in **Python**.
+
 ---
-
-### ⌘ Off Track
-
