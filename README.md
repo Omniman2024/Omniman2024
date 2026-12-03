@@ -51,8 +51,8 @@
 ### ⌘ Github Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Omniman2024&show_icons=true&theme=radical&hide_border=true&hide_rank=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omniman2024&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="./profile/stats.svg" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 ---
