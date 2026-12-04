@@ -48,7 +48,7 @@ Focusing on the intersection of **robotics**, **machine learning**, and **data s
 ### ⌘ Featured Projects
 | **Automated Defect Detection (ML + ROS 2)** | **Failsafe (Early-Warning Platform)** | **CineIQ (Hybrid Recommender)** |
 | :--- | :--- | :--- |
-| YOLOv5 defect detector on CSDD integrated into a ROS 2–Gazebo node; DoE + 50-gen GA improved sensitivity by 2.6% at 17.2 ms inference. | XGBoost + SHAP web app on faculty CSVs to flag at-risk students, reaching 73% recall via PR-curve threshold tuning. | Multi-stage recommender using SVD (0.8758 RMSE), TF-IDF, and DistilBERT (88.25% acc) with MLflow/SQLite, Parquet, and Streamlit. |
+| YOLOv5 detector on CSDD integrated into a ROS 2–Gazebo node; DoE + 50-gen GA lifted sensitivity by 2.6% at 17.2 ms inference.<br><br>[![Repo](https://img.shields.io/badge/Repo-YOLO--ROS2-24292F?style=flat-square&logo=github)](https://bit.ly/YOLO-ROS2) [![Drive](https://img.shields.io/badge/Drive-Demo-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://bit.ly/driveYOLO) | XGBoost + SHAP web app on faculty CSVs to flag at-risk students, hitting 73% recall via PR-curve threshold tuning.<br><br>[![Link](https://img.shields.io/badge/Project-Failsafe-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://tinyurl.com/FailSafe26) | Multi-stage recommender combining SVD (0.8758 RMSE), TF-IDF, and DistilBERT (88.25% acc) with MLflow/SQLite, Parquet, and Streamlit.<br><br>[![Repo](https://img.shields.io/badge/Repo-CineIQ-24292F?style=flat-square&logo=github)](https://bit.ly/Cine_IQ) |
 
 ---
 
