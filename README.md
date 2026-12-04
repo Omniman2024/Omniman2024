@@ -20,6 +20,7 @@
 ---
 
 ### ⌘ About Me
+Focusing on the intersection of **robotics**, **machine learning**, and **data science**—combining physical systems and simulation with applied ML, statistical modeling, and algorithmic problem-solving. Outside of engineering and code, I occasionally play **chess** and watch **movies**. 
 
 ---
 
@@ -45,6 +46,9 @@
 ---
 
 ### ⌘ Featured Projects
+| **Automated Defect Detection (ML + ROS 2)** | **Failsafe (Early-Warning Platform)** | **CineIQ (Hybrid Recommender)** |
+| :--- | :--- | :--- |
+| YOLOv5 defect detector on CSDD integrated into a ROS 2–Gazebo node; DoE + 50-gen GA improved sensitivity by 2.6% at 17.2 ms inference. | XGBoost + SHAP web app on faculty CSVs to flag at-risk students, reaching 73% recall via PR-curve threshold tuning. | Multi-stage recommender using SVD (0.8758 RMSE), TF-IDF, and DistilBERT (88.25% acc) with MLflow/SQLite, Parquet, and Streamlit. |
 
 ---
 
